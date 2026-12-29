@@ -1,0 +1,27 @@
+{
+  "name": "MGL | KAP — منظومة الأشجار والمشتل المتكاملة v11.6 CrossLinked-v55",
+  "short_name": "KAP Trees",
+  "description": "منظومة الأشجار والمشتل الميدانية لمشروع MGL | KAP — 32 شاشة أوفلاين + IndexedDB + المستخلصات IPC + صيانة 30/60/90 + KML/AutoCAD مع إكسل v55",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f0fdf4",
+  "theme_color": "#065f46",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
